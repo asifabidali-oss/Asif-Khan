@@ -1,0 +1,6 @@
+{
+  "name": "Blood Sugar Tracker & Advisor",
+  "description": "Track blood sugar levels with audio alarms for high readings and get custom AI nutrition and diet advice based on meal logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
